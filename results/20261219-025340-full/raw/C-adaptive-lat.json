@@ -1,0 +1,7 @@
+{
+ "id": "C-adaptive-lat",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 14.031,
+ "command": "build/reforge_bench --model adaptive --workload compute --stages 4@0,200@300,4@1500,200@2000 --size 5000000 --max-workers 8 --latency --reps 5 --warmup 1 --csv"
+}

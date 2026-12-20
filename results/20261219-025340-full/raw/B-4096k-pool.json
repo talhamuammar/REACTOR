@@ -1,0 +1,7 @@
+{
+ "id": "B-4096k-pool",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 1.121,
+ "command": "build/reforge_bench --model pool --workload data --tasks 200 --size 4096 --workers 4 --reps 7 --warmup 1 --csv"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "T-compute-fork",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 4.599,
+ "command": "taskset -c 0,2 build/reforge_bench --model fork --workload compute --tasks 200 --size 2000000 --workers 2 --reps 7 --warmup 1 --csv"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "F-demo-r1",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 1.025,
+ "command": "build/reforge_recovery_demo"
+}

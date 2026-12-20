@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" font-family="sans-serif" font-size="12"><rect width="880" height="420" fill="white"/>
+<text x="70" y="24" font-size="16" font-weight="bold">Memory tasks, 4 workers: malloc per task vs reused arena</text>
+<text x="70" y="44" fill="#555">v0.7.0+dirty, memory: tasks=400 size=4096 workers=4 reps=7; median, whiskers min-max</text>
+<text x="16" y="210.0" transform="rotate(-90 16 210.0)" text-anchor="middle">wall time (ms), lower is better</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#ddd"/><text x="64" y="354.0" text-anchor="end">0</text>
+<line x1="70" x2="860" y1="294.0" y2="294.0" stroke="#ddd"/><text x="64" y="298.0" text-anchor="end">40</text>
+<line x1="70" x2="860" y1="238.0" y2="238.0" stroke="#ddd"/><text x="64" y="242.0" text-anchor="end">80</text>
+<line x1="70" x2="860" y1="182.0" y2="182.0" stroke="#ddd"/><text x="64" y="186.0" text-anchor="end">120</text>
+<line x1="70" x2="860" y1="126.0" y2="126.0" stroke="#ddd"/><text x="64" y="130.0" text-anchor="end">160</text>
+<line x1="70" x2="860" y1="70.0" y2="70.0" stroke="#ddd"/><text x="64" y="74.0" text-anchor="end">200</text>
+<text x="465.0" y="368" text-anchor="middle">wall</text>
+<rect x="188.5" y="127.8" width="274.5" height="222.2" fill="#4C78A8"/>
+<line x1="325.8" x2="325.8" y1="131.4" y2="124.1" stroke="#222"/><line x1="322.8" x2="328.8" y1="124.1" y2="124.1" stroke="#222"/>
+<text x="325.8" y="119.1" text-anchor="middle" font-size="11">158.7</text>
+<rect x="465.0" y="267.3" width="274.5" height="82.7" fill="#F58518"/>
+<line x1="602.2" x2="602.2" y1="268.6" y2="264.4" stroke="#222"/><line x1="599.2" x2="605.2" y1="264.4" y2="264.4" stroke="#222"/>
+<text x="602.2" y="259.4" text-anchor="middle" font-size="11">59.04</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#222"/>
+<rect x="70" y="396" width="12" height="12" fill="#4C78A8"/><text x="87" y="406">shm (malloc per task)</text>
+<rect x="220" y="396" width="12" height="12" fill="#F58518"/><text x="237" y="406">adaptive retain (arena)</text>
+</svg>

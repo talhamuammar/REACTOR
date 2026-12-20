@@ -1,0 +1,7 @@
+{
+ "id": "A-compute-sequential",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 7.889,
+ "command": "build/reforge_bench --model sequential --workload compute --tasks 200 --size 2000000 --workers 8 --reps 7 --warmup 1 --csv"
+}

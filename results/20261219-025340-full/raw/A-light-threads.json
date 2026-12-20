@@ -1,0 +1,7 @@
+{
+ "id": "A-light-threads",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.191,
+ "command": "build/reforge_bench --model threads --workload light --tasks 1000 --workers 8 --reps 7 --warmup 1 --csv"
+}

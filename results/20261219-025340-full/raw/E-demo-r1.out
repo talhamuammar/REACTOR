@@ -1,0 +1,13 @@
+one persistent worker; 6 x 16 MiB, 9 x 256 KiB, 600 ms idle, 6 x 16 MiB, 1 x 256 KiB
+Rss is read by the worker itself just before a task (KiB)
+
+policy     after burst after small  after idle   after 2nd   madvise advised KiB   min.flt   cpu ms   same
+retain           17628       17628       17628       17628         0           0      4127       34    yes
+immediate         1248        1248        1248        1248        23      199424     49887       80    yes
+adaptive         17700        1892        1636       18020         2       16384      8230       42    yes
+
+same worker for all tasks, one process created: yes
+results equal to fresh processes (fork model): yes
+adaptive Rss after idle is below half of retain's: yes (1636 vs 17628 KiB)
+reclaimed pages were used again by the second burst: yes
+Rss is the resident set including the small shared slot; advised bytes are what madvise() was asked to drop, not a measure of freed memory.

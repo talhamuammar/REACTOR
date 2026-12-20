@@ -1,0 +1,7 @@
+{
+ "id": "T-mem-shm",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 1.223,
+ "command": "taskset -c 0,2 build/reforge_bench --model shm --workload memory --tasks 200 --size 4096 --workers 2 --reps 7 --warmup 1 --csv"
+}

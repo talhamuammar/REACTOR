@@ -1,0 +1,7 @@
+{
+ "id": "A-light-sequential",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.002,
+ "command": "build/reforge_bench --model sequential --workload light --tasks 1000 --workers 8 --reps 7 --warmup 1 --csv"
+}

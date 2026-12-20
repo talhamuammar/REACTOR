@@ -1,0 +1,7 @@
+{
+ "id": "T-data-shm",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.186,
+ "command": "taskset -c 0,2 build/reforge_bench --model shm --workload data --tasks 200 --size 1024 --workers 2 --reps 7 --warmup 1 --csv"
+}

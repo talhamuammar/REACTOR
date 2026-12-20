@@ -1,0 +1,7 @@
+{
+ "id": "T-mem-budget",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.486,
+ "command": "taskset -c 0,2 build/reforge_bench --model adaptive --workload memory --tasks 200 --size 4096 --max-workers 2 --memory-budget 64 --reps 7 --warmup 1 --csv"
+}

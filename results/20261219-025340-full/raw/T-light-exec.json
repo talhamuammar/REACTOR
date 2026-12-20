@@ -1,0 +1,7 @@
+{
+ "id": "T-light-exec",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 3.481,
+ "command": "taskset -c 0,2 build/reforge_bench --model exec --workload light --tasks 1000 --workers 2 --reps 7 --warmup 1 --csv"
+}

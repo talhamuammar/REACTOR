@@ -1,0 +1,7 @@
+{
+ "id": "D-retain",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.477,
+ "command": "build/reforge_bench --model adaptive --workload memory --tasks 400 --size 4096 --max-workers 4 --reclaim retain --reps 7 --warmup 1 --csv"
+}

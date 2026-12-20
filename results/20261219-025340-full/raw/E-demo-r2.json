@@ -1,0 +1,7 @@
+{
+ "id": "E-demo-r2",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 2.126,
+ "command": "build/reforge_reclaim_demo"
+}

@@ -1,0 +1,279 @@
+{
+ "reforge_reclaim_demo": [
+  {
+   "policies": {
+    "retain": {
+     "rss_kib": [
+      17628,
+      17628,
+      17628,
+      17628
+     ],
+     "madvise": 0,
+     "advised_kib": 0,
+     "minflt": 4127,
+     "cpu_ms": 34,
+     "same_results": true
+    },
+    "immediate": {
+     "rss_kib": [
+      1248,
+      1248,
+      1248,
+      1248
+     ],
+     "madvise": 23,
+     "advised_kib": 199424,
+     "minflt": 49887,
+     "cpu_ms": 80,
+     "same_results": true
+    },
+    "adaptive": {
+     "rss_kib": [
+      17700,
+      1892,
+      1636,
+      18020
+     ],
+     "madvise": 2,
+     "advised_kib": 16384,
+     "minflt": 8230,
+     "cpu_ms": 42,
+     "same_results": true
+    }
+   },
+   "checks": {
+    "same worker for all tasks, one process created": true,
+    "results equal to fresh processes (fork model)": true,
+    "adaptive Rss after idle is below half of retain's": true,
+    "reclaimed pages were used again by the second burst": true
+   }
+  },
+  {
+   "policies": {
+    "retain": {
+     "rss_kib": [
+      17632,
+      17632,
+      17632,
+      17632
+     ],
+     "madvise": 0,
+     "advised_kib": 0,
+     "minflt": 4126,
+     "cpu_ms": 33,
+     "same_results": true
+    },
+    "immediate": {
+     "rss_kib": [
+      1252,
+      1252,
+      1252,
+      1252
+     ],
+     "madvise": 23,
+     "advised_kib": 199424,
+     "minflt": 49886,
+     "cpu_ms": 81,
+     "same_results": true
+    },
+    "adaptive": {
+     "rss_kib": [
+      17700,
+      1892,
+      1636,
+      18020
+     ],
+     "madvise": 2,
+     "advised_kib": 16384,
+     "minflt": 8229,
+     "cpu_ms": 36,
+     "same_results": true
+    }
+   },
+   "checks": {
+    "same worker for all tasks, one process created": true,
+    "results equal to fresh processes (fork model)": true,
+    "adaptive Rss after idle is below half of retain's": true,
+    "reclaimed pages were used again by the second burst": true
+   }
+  },
+  {
+   "policies": {
+    "retain": {
+     "rss_kib": [
+      17628,
+      17628,
+      17628,
+      17628
+     ],
+     "madvise": 0,
+     "advised_kib": 0,
+     "minflt": 4127,
+     "cpu_ms": 32,
+     "same_results": true
+    },
+    "immediate": {
+     "rss_kib": [
+      1248,
+      1248,
+      1248,
+      1248
+     ],
+     "madvise": 23,
+     "advised_kib": 199424,
+     "minflt": 49887,
+     "cpu_ms": 76,
+     "same_results": true
+    },
+    "adaptive": {
+     "rss_kib": [
+      17700,
+      1892,
+      1636,
+      18020
+     ],
+     "madvise": 2,
+     "advised_kib": 16384,
+     "minflt": 8230,
+     "cpu_ms": 38,
+     "same_results": true
+    }
+   },
+   "checks": {
+    "same worker for all tasks, one process created": true,
+    "results equal to fresh processes (fork model)": true,
+    "adaptive Rss after idle is below half of retain's": true,
+    "reclaimed pages were used again by the second burst": true
+   }
+  }
+ ],
+ "reforge_recovery_demo": [
+  [
+   {
+    "title": "1. reference: 48 tasks, 4 adaptive workers, no fault",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 4,
+    "retries": 0,
+    "replacements": 0,
+    "ok": 0,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "2. worker crashes (SIGSEGV) during task 17, once",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 5,
+    "retries": 1,
+    "replacements": 1,
+    "ok": 5,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "3. worker hangs in task 17 past the 1 s timeout, once",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 5,
+    "retries": 1,
+    "replacements": 1,
+    "ok": 5,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "4. task 17 crashes on every attempt, retry limit 2",
+    "checksum": null,
+    "processes": null,
+    "retries": 0,
+    "replacements": 0,
+    "ok": 3,
+    "failed": 0,
+    "ended": "task 17 failed 3 times (retry limit 2): worker killed by signal 11"
+   }
+  ],
+  [
+   {
+    "title": "1. reference: 48 tasks, 4 adaptive workers, no fault",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 4,
+    "retries": 0,
+    "replacements": 0,
+    "ok": 0,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "2. worker crashes (SIGSEGV) during task 17, once",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 5,
+    "retries": 1,
+    "replacements": 1,
+    "ok": 5,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "3. worker hangs in task 17 past the 1 s timeout, once",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 5,
+    "retries": 1,
+    "replacements": 1,
+    "ok": 5,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "4. task 17 crashes on every attempt, retry limit 2",
+    "checksum": null,
+    "processes": null,
+    "retries": 0,
+    "replacements": 0,
+    "ok": 3,
+    "failed": 0,
+    "ended": "task 17 failed 3 times (retry limit 2): worker killed by signal 11"
+   }
+  ],
+  [
+   {
+    "title": "1. reference: 48 tasks, 4 adaptive workers, no fault",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 4,
+    "retries": 0,
+    "replacements": 0,
+    "ok": 0,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "2. worker crashes (SIGSEGV) during task 17, once",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 5,
+    "retries": 1,
+    "replacements": 1,
+    "ok": 5,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "3. worker hangs in task 17 past the 1 s timeout, once",
+    "checksum": "9fd63aac3f629aea",
+    "processes": 5,
+    "retries": 1,
+    "replacements": 1,
+    "ok": 5,
+    "failed": 0,
+    "ended": null
+   },
+   {
+    "title": "4. task 17 crashes on every attempt, retry limit 2",
+    "checksum": null,
+    "processes": null,
+    "retries": 0,
+    "replacements": 0,
+    "ok": 3,
+    "failed": 0,
+    "ended": "task 17 failed 3 times (retry limit 2): worker killed by signal 11"
+   }
+  ]
+ ]
+}

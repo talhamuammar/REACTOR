@@ -1,0 +1,7 @@
+{
+ "id": "T-mem-retain",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.469,
+ "command": "taskset -c 0,2 build/reforge_bench --model adaptive --workload memory --tasks 200 --size 4096 --max-workers 2 --reclaim retain --reps 7 --warmup 1 --csv"
+}

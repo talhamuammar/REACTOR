@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" font-family="sans-serif" font-size="12"><rect width="880" height="420" fill="white"/>
+<text x="70" y="24" font-size="16" font-weight="bold">Staged arrivals: task latency from arrival</text>
+<text x="70" y="44" fill="#555">v0.7.0+dirty, compute: stages=4@0,200@300,4@1500,200@2000 size=5000000 workers=8 reps=5; latency runs; median, whiskers min-max</text>
+<text x="16" y="210.0" transform="rotate(-90 16 210.0)" text-anchor="middle">latency (ms), lower is better</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#ddd"/><text x="64" y="354.0" text-anchor="end">0</text>
+<line x1="70" x2="860" y1="294.0" y2="294.0" stroke="#ddd"/><text x="64" y="298.0" text-anchor="end">100</text>
+<line x1="70" x2="860" y1="238.0" y2="238.0" stroke="#ddd"/><text x="64" y="242.0" text-anchor="end">200</text>
+<line x1="70" x2="860" y1="182.0" y2="182.0" stroke="#ddd"/><text x="64" y="186.0" text-anchor="end">300</text>
+<line x1="70" x2="860" y1="126.0" y2="126.0" stroke="#ddd"/><text x="64" y="130.0" text-anchor="end">400</text>
+<line x1="70" x2="860" y1="70.0" y2="70.0" stroke="#ddd"/><text x="64" y="74.0" text-anchor="end">500</text>
+<text x="267.5" y="368" text-anchor="middle">p50</text>
+<rect x="129.2" y="260.6" width="136.2" height="89.4" fill="#4C78A8"/>
+<text x="197.4" y="255.6" text-anchor="middle" font-size="11">159.6</text>
+<rect x="267.5" y="251.2" width="136.2" height="98.8" fill="#F58518"/>
+<text x="335.6" y="246.2" text-anchor="middle" font-size="11">176.4</text>
+<text x="662.5" y="368" text-anchor="middle">p95</text>
+<rect x="524.2" y="183.4" width="136.2" height="166.6" fill="#4C78A8"/>
+<text x="592.4" y="178.4" text-anchor="middle" font-size="11">297.5</text>
+<rect x="662.5" y="171.3" width="136.2" height="178.7" fill="#F58518"/>
+<text x="730.6" y="166.3" text-anchor="middle" font-size="11">319.1</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#222"/>
+<rect x="70" y="396" width="12" height="12" fill="#4C78A8"/><text x="87" y="406">fixed</text>
+<rect x="220" y="396" width="12" height="12" fill="#F58518"/><text x="237" y="406">adaptive</text>
+</svg>

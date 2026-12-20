@@ -1,0 +1,7 @@
+{
+ "id": "C-fixed-lat",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 13.875,
+ "command": "build/reforge_bench --model shm --workload compute --stages 4@0,200@300,4@1500,200@2000 --size 5000000 --workers 8 --latency --reps 5 --warmup 1 --csv"
+}

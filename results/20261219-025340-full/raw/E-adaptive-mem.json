@@ -1,0 +1,7 @@
+{
+ "id": "E-adaptive-mem",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.098,
+ "command": "build/reforge_bench --model adaptive --workload memory --sizes 100@4096,300@128 --max-workers 4 --reclaim adaptive --memory --sample-ms 1 --reps 3 --warmup 1 --csv"
+}

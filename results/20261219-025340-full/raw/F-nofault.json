@@ -1,0 +1,7 @@
+{
+ "id": "F-nofault",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.345,
+ "command": "build/reforge_bench --model adaptive --workload compute --tasks 400 --size 200000 --max-workers 4 --recover --reps 5 --warmup 1 --csv"
+}

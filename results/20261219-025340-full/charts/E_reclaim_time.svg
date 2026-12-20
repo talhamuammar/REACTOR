@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" font-family="sans-serif" font-size="12"><rect width="880" height="420" fill="white"/>
+<text x="70" y="24" font-size="16" font-weight="bold">Variable-size memory tasks: wall time by reclaim policy</text>
+<text x="70" y="44" fill="#555">v0.7.0+dirty, memory: sizes=100@4096,300@128 max-workers=4 reps=7; median, whiskers min-max</text>
+<text x="16" y="210.0" transform="rotate(-90 16 210.0)" text-anchor="middle">wall time (ms), lower is better</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#ddd"/><text x="64" y="354.0" text-anchor="end">0</text>
+<line x1="70" x2="860" y1="294.0" y2="294.0" stroke="#ddd"/><text x="64" y="298.0" text-anchor="end">10</text>
+<line x1="70" x2="860" y1="238.0" y2="238.0" stroke="#ddd"/><text x="64" y="242.0" text-anchor="end">20</text>
+<line x1="70" x2="860" y1="182.0" y2="182.0" stroke="#ddd"/><text x="64" y="186.0" text-anchor="end">30</text>
+<line x1="70" x2="860" y1="126.0" y2="126.0" stroke="#ddd"/><text x="64" y="130.0" text-anchor="end">40</text>
+<line x1="70" x2="860" y1="70.0" y2="70.0" stroke="#ddd"/><text x="64" y="74.0" text-anchor="end">50</text>
+<text x="465.0" y="368" text-anchor="middle">wall</text>
+<rect x="188.5" y="231.5" width="182.3" height="118.5" fill="#4C78A8"/>
+<line x1="279.7" x2="279.7" y1="235.1" y2="230.4" stroke="#222"/><line x1="276.7" x2="282.7" y1="230.4" y2="230.4" stroke="#222"/>
+<text x="279.7" y="225.4" text-anchor="middle" font-size="11">21.16</text>
+<rect x="372.8" y="75.5" width="182.3" height="274.5" fill="#F58518"/>
+<line x1="464.0" x2="464.0" y1="86.8" y2="71.6" stroke="#222"/><line x1="461.0" x2="467.0" y1="71.6" y2="71.6" stroke="#222"/>
+<text x="464.0" y="66.6" text-anchor="middle" font-size="11">49.03</text>
+<rect x="557.2" y="223.6" width="182.3" height="126.4" fill="#54A24B"/>
+<line x1="648.3" x2="648.3" y1="233.2" y2="209.5" stroke="#222"/><line x1="645.3" x2="651.3" y1="209.5" y2="209.5" stroke="#222"/>
+<text x="648.3" y="204.5" text-anchor="middle" font-size="11">22.58</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#222"/>
+<rect x="70" y="396" width="12" height="12" fill="#4C78A8"/><text x="87" y="406">retain</text>
+<rect x="220" y="396" width="12" height="12" fill="#F58518"/><text x="237" y="406">immediate</text>
+<rect x="370" y="396" width="12" height="12" fill="#54A24B"/><text x="387" y="406">adaptive</text>
+</svg>

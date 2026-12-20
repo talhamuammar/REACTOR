@@ -1,0 +1,7 @@
+{
+ "id": "B-64k-shm",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.033,
+ "command": "build/reforge_bench --model shm --workload data --tasks 200 --size 64 --workers 4 --reps 7 --warmup 1 --csv"
+}

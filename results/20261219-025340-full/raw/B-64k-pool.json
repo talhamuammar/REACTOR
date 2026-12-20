@@ -1,0 +1,7 @@
+{
+ "id": "B-64k-pool",
+ "status": "ok",
+ "returncode": 0,
+ "seconds": 0.048,
+ "command": "build/reforge_bench --model pool --workload data --tasks 200 --size 64 --workers 4 --reps 7 --warmup 1 --csv"
+}

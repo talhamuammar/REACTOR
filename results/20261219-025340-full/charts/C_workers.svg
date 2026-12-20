@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" font-family="sans-serif" font-size="12"><rect width="880" height="420" fill="white"/>
+<text x="70" y="24" font-size="16" font-weight="bold">Staged arrivals: workers in use</text>
+<text x="70" y="44" fill="#555">v0.7.0+dirty, compute: stages=4@0,200@300,4@1500,200@2000 size=5000000 workers=8 reps=5; same cap for both; median, whiskers min-max</text>
+<text x="16" y="210.0" transform="rotate(-90 16 210.0)" text-anchor="middle">workers</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#ddd"/><text x="64" y="354.0" text-anchor="end">0</text>
+<line x1="70" x2="860" y1="294.0" y2="294.0" stroke="#ddd"/><text x="64" y="298.0" text-anchor="end">2</text>
+<line x1="70" x2="860" y1="238.0" y2="238.0" stroke="#ddd"/><text x="64" y="242.0" text-anchor="end">4</text>
+<line x1="70" x2="860" y1="182.0" y2="182.0" stroke="#ddd"/><text x="64" y="186.0" text-anchor="end">6</text>
+<line x1="70" x2="860" y1="126.0" y2="126.0" stroke="#ddd"/><text x="64" y="130.0" text-anchor="end">8</text>
+<line x1="70" x2="860" y1="70.0" y2="70.0" stroke="#ddd"/><text x="64" y="74.0" text-anchor="end">10</text>
+<text x="267.5" y="368" text-anchor="middle">mean</text>
+<rect x="129.2" y="126.0" width="136.2" height="224.0" fill="#4C78A8"/>
+<text x="197.4" y="121.0" text-anchor="middle" font-size="11">8</text>
+<rect x="267.5" y="245.0" width="136.2" height="105.0" fill="#F58518"/>
+<text x="335.6" y="240.0" text-anchor="middle" font-size="11">3.75</text>
+<text x="662.5" y="368" text-anchor="middle">peak</text>
+<rect x="524.2" y="126.0" width="136.2" height="224.0" fill="#4C78A8"/>
+<text x="592.4" y="121.0" text-anchor="middle" font-size="11">8</text>
+<rect x="662.5" y="126.0" width="136.2" height="224.0" fill="#F58518"/>
+<text x="730.6" y="121.0" text-anchor="middle" font-size="11">8</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#222"/>
+<rect x="70" y="396" width="12" height="12" fill="#4C78A8"/><text x="87" y="406">fixed</text>
+<rect x="220" y="396" width="12" height="12" fill="#F58518"/><text x="237" y="406">adaptive</text>
+</svg>

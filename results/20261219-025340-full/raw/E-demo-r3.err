@@ -1,0 +1,3 @@
+adaptive decision trace:
+reclaim pid 83837: demand dropped  keep    256 KiB, advised  16128 KiB
+reclaim pid 83837: idle            keep      0 KiB, advised    256 KiB

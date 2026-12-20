@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" font-family="sans-serif" font-size="12"><rect width="880" height="420" fill="white"/>
+<text x="70" y="24" font-size="16" font-weight="bold">Data tasks: socket pool vs shared-memory pool</text>
+<text x="70" y="44" fill="#555">v0.7.0+dirty, data: tasks=200 size=64 workers=4 reps=7; size varies; median, whiskers min-max</text>
+<text x="16" y="210.0" transform="rotate(-90 16 210.0)" text-anchor="middle">wall time (ms), lower is better</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#ddd"/><text x="64" y="354.0" text-anchor="end">0</text>
+<line x1="70" x2="860" y1="294.0" y2="294.0" stroke="#ddd"/><text x="64" y="298.0" text-anchor="end">40</text>
+<line x1="70" x2="860" y1="238.0" y2="238.0" stroke="#ddd"/><text x="64" y="242.0" text-anchor="end">80</text>
+<line x1="70" x2="860" y1="182.0" y2="182.0" stroke="#ddd"/><text x="64" y="186.0" text-anchor="end">120</text>
+<line x1="70" x2="860" y1="126.0" y2="126.0" stroke="#ddd"/><text x="64" y="130.0" text-anchor="end">160</text>
+<line x1="70" x2="860" y1="70.0" y2="70.0" stroke="#ddd"/><text x="64" y="74.0" text-anchor="end">200</text>
+<text x="201.7" y="368" text-anchor="middle">64 KiB</text>
+<rect x="109.5" y="342.2" width="90.2" height="7.8" fill="#4C78A8"/>
+<line x1="154.6" x2="154.6" y1="342.4" y2="341.2" stroke="#222"/><line x1="151.6" x2="157.6" y1="341.2" y2="341.2" stroke="#222"/>
+<text x="154.6" y="336.2" text-anchor="middle" font-size="11">5.549</text>
+<rect x="201.7" y="344.6" width="90.2" height="5.4" fill="#F58518"/>
+<line x1="246.8" x2="246.8" y1="344.7" y2="344.4" stroke="#222"/><line x1="243.8" x2="249.8" y1="344.4" y2="344.4" stroke="#222"/>
+<text x="246.8" y="339.4" text-anchor="middle" font-size="11">3.882</text>
+<text x="465.0" y="368" text-anchor="middle">1 MiB</text>
+<rect x="372.8" y="296.2" width="90.2" height="53.8" fill="#4C78A8"/>
+<line x1="417.9" x2="417.9" y1="299.2" y2="295.0" stroke="#222"/><line x1="414.9" x2="420.9" y1="295.0" y2="295.0" stroke="#222"/>
+<text x="417.9" y="290.0" text-anchor="middle" font-size="11">38.42</text>
+<rect x="465.0" y="331.8" width="90.2" height="18.2" fill="#F58518"/>
+<line x1="510.1" x2="510.1" y1="332.1" y2="331.4" stroke="#222"/><line x1="507.1" x2="513.1" y1="331.4" y2="331.4" stroke="#222"/>
+<text x="510.1" y="326.4" text-anchor="middle" font-size="11">12.97</text>
+<text x="728.3" y="368" text-anchor="middle">4 MiB</text>
+<rect x="636.2" y="160.6" width="90.2" height="189.4" fill="#4C78A8"/>
+<line x1="681.2" x2="681.2" y1="174.2" y2="106.8" stroke="#222"/><line x1="678.2" x2="684.2" y1="106.8" y2="106.8" stroke="#222"/>
+<text x="681.2" y="101.8" text-anchor="middle" font-size="11">135.3</text>
+<rect x="728.3" y="280.2" width="90.2" height="69.8" fill="#F58518"/>
+<line x1="773.4" x2="773.4" y1="287.0" y2="267.4" stroke="#222"/><line x1="770.4" x2="776.4" y1="267.4" y2="267.4" stroke="#222"/>
+<text x="773.4" y="262.4" text-anchor="middle" font-size="11">49.83</text>
+<line x1="70" x2="860" y1="350.0" y2="350.0" stroke="#222"/>
+<rect x="70" y="396" width="12" height="12" fill="#4C78A8"/><text x="87" y="406">pool</text>
+<rect x="220" y="396" width="12" height="12" fill="#F58518"/><text x="237" y="406">shm</text>
+</svg>

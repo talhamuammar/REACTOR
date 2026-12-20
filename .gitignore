@@ -1,0 +1,27 @@
+/build*/
+*.o
+core
+core.*
+perf.data*
+.vscode/
+
+# Benchmark results: keep only the retained reference run
+/results/*
+!/results/20261219-025340-full/
+__pycache__/
+
+# Build artifacts and caches
+*.a
+*.so
+*.pyc
+
+# Editor, OS and archive files
+.idea/
+*.swp
+*~
+.DS_Store
+*Zone.Identifier
+*.zip
+
+# Local secrets
+.env
