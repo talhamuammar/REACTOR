@@ -27,10 +27,10 @@ directly on Linux system calls and small enough to read and understand.
 
 ## Project Video Demonstration
 
-<!-- VIDEO: replace YOUR_VIDEO_URL with your YouTube or Google Drive link. -->
+<!-- VIDEO: project demonstration on YouTube. -->
 <!-- THUMBNAIL: optionally replace assets/video-thumbnail.svg with your own image path. -->
 <div align="center">
-  <a href="YOUR_VIDEO_URL">
+  <a href="https://youtu.be/EGzMw4OskkU">
     <img src="assets/video-thumbnail.svg" alt="Watch the REACTOR video demonstration" width="720">
   </a>
   <p><em>Click the preview to watch the demonstration.</em></p>
