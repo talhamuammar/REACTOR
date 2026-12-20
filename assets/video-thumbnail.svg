@@ -1,10 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="REACTOR project video demonstration">
-  <rect width="1280" height="720" fill="#0d1117"/>
-  <rect x="24" y="24" width="1232" height="672" rx="20" fill="none" stroke="#30363d" stroke-width="3"/>
-  <text x="640" y="170" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="10" fill="#e6edf3">REACTOR</text>
-  <text x="640" y="228" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#8b949e">Adaptive process recycling and execution engine for Linux</text>
-  <circle cx="640" cy="410" r="104" fill="#238636"/>
-  <path d="M606 352 L606 468 L706 410 Z" fill="#ffffff"/>
-  <text x="640" y="600" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="34" fill="#3fb950">Watch the project demonstration</text>
-  <text x="640" y="648" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="22" fill="#8b949e">live workers · scaling · memory reclamation · crash recovery</text>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280" height="720"
+     viewBox="0 0 640 360">
+
+  <rect width="640" height="360" fill="#141414"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="36" y="46"
+          font-size="12"
+          letter-spacing="2"
+          fill="#a3a3a3">
+      CSE323 / OPERATING SYSTEMS
+    </text>
+
+    <path d="M36 64H604" stroke="#404040"/>
+
+    <text x="32" y="162"
+          font-size="76"
+          font-weight="800"
+          letter-spacing="-4"
+          fill="#f5f5f5">REACTOR</text>
+
+    <text x="37" y="198"
+          font-size="18" fill="#bdbdbd">
+      Adaptive process recycling
+    </text>
+
+    <text x="37" y="222"
+          font-size="18" fill="#bdbdbd">
+      and execution engine for Linux.
+    </text>
+
+    <rect x="36" y="262"
+          width="155" height="36"
+          rx="3" fill="#ededed"/>
+
+    <path d="M50 273L50 287L62 280Z"
+          fill="#141414"/>
+
+    <text x="73" y="284"
+          font-size="12"
+          font-weight="600"
+          fill="#141414">Watch demo</text>
+
+    <text x="604" y="328"
+          text-anchor="end"
+          font-size="12"
+          fill="#999999">Talha Muammar</text>
+
+  </g>
 </svg>
