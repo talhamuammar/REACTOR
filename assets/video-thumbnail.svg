@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="REACTOR project video demonstration">
+  <rect width="1280" height="720" fill="#0d1117"/>
+  <rect x="24" y="24" width="1232" height="672" rx="20" fill="none" stroke="#30363d" stroke-width="3"/>
+  <text x="640" y="170" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="10" fill="#e6edf3">REACTOR</text>
+  <text x="640" y="228" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#8b949e">Adaptive process recycling and execution engine for Linux</text>
+  <circle cx="640" cy="410" r="104" fill="#238636"/>
+  <path d="M606 352 L606 468 L706 410 Z" fill="#ffffff"/>
+  <text x="640" y="600" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="34" fill="#3fb950">Watch the project demonstration</text>
+  <text x="640" y="648" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="22" fill="#8b949e">live workers · scaling · memory reclamation · crash recovery</text>
+</svg>
